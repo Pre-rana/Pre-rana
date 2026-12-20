@@ -1,11 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="660" height="490" viewBox="0 0 660 490">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="490" viewBox="0 0 860 490">
   <style>
-    .blink { animation: cursor-blink 1.1s steps(1) infinite; }
-    @keyframes cursor-blink { 50% { opacity: 0; } }
+    .blink {
+      opacity: 0;
+      animation: cursor-blink 1.1s steps(1) 22s infinite;
+    }
+    @keyframes cursor-blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .typing {
+      clip-path: inset(0 100% 0 0);
+      animation: type-line 1.1s steps(28, end) var(--delay) forwards;
+    }
+    @keyframes type-line {
+      0% { clip-path: inset(0 100% 0 0); }
+      100% { clip-path: inset(0 0 0 0); }
+    }
   </style>
 
   
-  <rect width="660" height="490" rx="10" fill="#171719" />
+  <rect width="860" height="490" rx="10" fill="#171719" />
 
   
   <circle cx="36" cy="30" r="7.5" fill="#FF2E63" />
@@ -16,51 +31,51 @@
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">
 
     
-    <text x="30" y="74">
+    <text class="typing" style="--delay: 0s" x="30" y="74">
       <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ whoami</tspan>
     </text>
-    <text x="30" y="96" fill="#6CB6FF">Prerana Arya</text>
+    <text class="typing" style="--delay: 1.1s" x="30" y="96" fill="#6CB6FF">Prerana Arya</text>
 
     
-    <text x="30" y="118">
+    <text class="typing" style="--delay: 2.2s" x="30" y="118">
       <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ status --all</tspan>
     </text>
-    <text x="120" y="140" font-style="italic" fill="#D0D0D0">Profile Status</text>
+    <text class="typing" style="--delay: 3.3s" x="120" y="140" font-style="italic" fill="#D0D0D0">Profile Status</text>
 
     
-    <rect x="30" y="152" width="600" height="236" fill="none" stroke="#C8C8C8" stroke-width="1.2" />
-    <rect x="34" y="156" width="592" height="228" fill="none" stroke="#C8C8C8" stroke-width="1" />
+    <rect x="30" y="152" width="800" height="236" fill="none" stroke="#C8C8C8" stroke-width="1.2" />
+    <rect x="34" y="156" width="792" height="228" fill="none" stroke="#C8C8C8" stroke-width="1" />
     <line x1="172" y1="156" x2="172" y2="384" stroke="#C8C8C8" stroke-width="1" />
-    <line x1="34" y1="190" x2="626" y2="190" stroke="#C8C8C8" stroke-width="1" />
+    <line x1="34" y1="190" x2="826" y2="190" stroke="#C8C8C8" stroke-width="1" />
 
     
-    <text x="48" y="178" fill="#F4E06D" font-weight="700">Field</text>
-    <text x="188" y="178" fill="#F4E06D" font-weight="700">Details</text>
+    <text class="typing" style="--delay: 4.4s" x="48" y="178" fill="#F4E06D" font-weight="700">Field</text>
+    <text class="typing" style="--delay: 5.5s" x="188" y="178" fill="#F4E06D" font-weight="700">Details</text>
 
     
-    <text x="48" y="218" fill="#6CB6FF">Role</text>
-    <text x="188" y="218" fill="#A6E22E">Incoming Intern @ Novartis</text>
+    <text class="typing" style="--delay: 6.6s" x="48" y="218" fill="#6CB6FF">Role</text>
+    <text class="typing" style="--delay: 7.7s" x="188" y="218" fill="#A6E22E">Incoming Intern @ Novartis</text>
 
-    <text x="48" y="246" fill="#6CB6FF">Research</text>
-    <text x="188" y="246" fill="#A6E22E">Post-Quantum Audio Authorization</text>
+    <text class="typing" style="--delay: 8.8s" x="48" y="246" fill="#6CB6FF">Research</text>
+    <text class="typing" style="--delay: 9.9s" x="188" y="246" fill="#A6E22E">Post-Quantum Audio Authorization</text>
 
-    <text x="48" y="274" fill="#6CB6FF">Building</text>
-    <text x="188" y="274" fill="#A6E22E">FastAPI Backends &amp; Agentic Workflows</text>
+    <text class="typing" style="--delay: 11s" x="48" y="274" fill="#6CB6FF">Building</text>
+    <text class="typing" style="--delay: 12.1s" x="188" y="274" fill="#A6E22E">FastAPI Backends &amp; Agentic Workflows</text>
 
-    <text x="48" y="302" fill="#6CB6FF">Past Intern</text>
-    <text x="188" y="302" fill="#A6E22E">Cybersecurity @ C-DAC Noida</text>
+    <text class="typing" style="--delay: 13.2s" x="48" y="302" fill="#6CB6FF">Past Intern</text>
+    <text class="typing" style="--delay: 14.3s" x="188" y="302" fill="#A6E22E">Cybersecurity @ C-DAC Noida</text>
 
-    <text x="48" y="330" fill="#6CB6FF">Leadership</text>
-    <text x="188" y="330" fill="#A6E22E">Ex-President @ AssetMerkle, IGDTUW</text>
+    <text class="typing" style="--delay: 15.4s" x="48" y="330" fill="#6CB6FF">Leadership</text>
+    <text class="typing" style="--delay: 16.5s" x="188" y="330" fill="#A6E22E">Ex-President @ AssetMerkle, IGDTUW</text>
 
-    <text x="48" y="358" fill="#6CB6FF">Hackathons</text>
-    <text x="188" y="358" fill="#A6E22E">5+ Participated (Hack4Delhi '26 Semi-Finalist) (SIH '24 Semi-Finalist)</text>
+    <text class="typing" style="--delay: 17.6s" x="48" y="358" fill="#6CB6FF">Hackathons</text>
+    <text class="typing" style="--delay: 18.7s" x="188" y="358" fill="#A6E22E">5+ Participated (Hack4Delhi '26 Semi-Finalist) (SIH '24 Semi-Finalist)</text>
 
     
-    <text x="30" y="420">
+    <text class="typing" style="--delay: 19.8s" x="30" y="420">
       <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ exit</tspan>
     </text>
-    <text x="30" y="442" fill="#D8D8D8">exit</text>
+    <text class="typing" style="--delay: 20.9s" x="30" y="442" fill="#D8D8D8">exit</text>
     <rect class="blink" x="30" y="452" width="9" height="18" fill="#B8B8B8" />
 
   </g>

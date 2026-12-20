@@ -23,5 +23,5 @@ Off the screen, I have my ways of relaxing: good music and my fav playlist, admi
 </p>
 
 <div align="center">
-  <img src="terminal.svg" alt="Prerana Status Terminal" width="660" />
+  <img src="terminal.svg" alt="Prerana Status Terminal" width="860" />
 </div>
