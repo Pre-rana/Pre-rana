@@ -2,7 +2,60 @@
   <style>
     .blink { animation: cursor-blink 1.1s steps(1) infinite; }
     @keyframes cursor-blink { 50% { opacity: 0; } }
+
+    .whoami-reveal { animation: reveal-whoami 0.6s steps(6, end) 0.25s both; }
+    .status-reveal { animation: reveal-status 1.2s steps(12, end) 1.15s both; }
+    .uptime-reveal { animation: reveal-uptime 0.6s steps(6, end) 2.55s both; }
+    .exit-reveal { animation: reveal-exit 0.4s steps(4, end) 3.35s both; }
+
+    .whoami-output { animation: show-output 150ms ease-out 0.9s both; }
+    .status-output { animation: show-output 150ms ease-out 2.42s both; }
+    .uptime-output { animation: show-output 150ms ease-out 3.2s both; }
+    .exit-output { animation: show-output 150ms ease-out 3.8s both; }
+
+    .whoami-cursor { animation: cursor-whoami 0.65s steps(7, end) 0.25s both, cursor-blink 1.1s steps(1) infinite 0.25s; }
+    .status-cursor { animation: cursor-status 1.25s steps(13, end) 1.15s both, cursor-blink 1.1s steps(1) infinite 1.15s; }
+    .uptime-cursor { animation: cursor-uptime 0.65s steps(7, end) 2.55s both, cursor-blink 1.1s steps(1) infinite 2.55s; }
+    .exit-cursor { animation: cursor-exit 0.45s steps(5, end) 3.35s both, cursor-blink 1.1s steps(1) infinite 3.35s; }
+
+    @keyframes reveal-whoami { from { width: 0; } to { width: 51; } }
+    @keyframes reveal-status { from { width: 0; } to { width: 102; } }
+    @keyframes reveal-uptime { from { width: 0; } to { width: 51; } }
+    @keyframes reveal-exit { from { width: 0; } to { width: 34; } }
+    @keyframes show-output { from { opacity: 0; } to { opacity: 1; } }
+
+    @keyframes cursor-whoami {
+      0% { transform: translateX(0); opacity: 1; }
+      100% { transform: translateX(51px); opacity: 1; }
+    }
+    @keyframes cursor-status {
+      0% { transform: translateX(0); opacity: 1; }
+      100% { transform: translateX(102px); opacity: 1; }
+    }
+    @keyframes cursor-uptime {
+      0% { transform: translateX(0); opacity: 1; }
+      100% { transform: translateX(51px); opacity: 1; }
+    }
+    @keyframes cursor-exit {
+      0% { transform: translateX(0); opacity: 1; }
+      100% { transform: translateX(34px); opacity: 1; }
+    }
   </style>
+
+  <defs>
+    <clipPath id="whoamiClip" clipPathUnits="userSpaceOnUse">
+      <rect class="whoami-reveal" x="129" y="60" width="51" height="18" />
+    </clipPath>
+    <clipPath id="statusClip" clipPathUnits="userSpaceOnUse">
+      <rect class="status-reveal" x="129" y="104" width="102" height="18" />
+    </clipPath>
+    <clipPath id="uptimeClip" clipPathUnits="userSpaceOnUse">
+      <rect class="uptime-reveal" x="129" y="404" width="51" height="18" />
+    </clipPath>
+    <clipPath id="exitClip" clipPathUnits="userSpaceOnUse">
+      <rect class="exit-reveal" x="129" y="450" width="34" height="18" />
+    </clipPath>
+  </defs>
 
   
   <rect width="660" height="540" rx="10" fill="#171719" />
@@ -17,17 +70,25 @@
 
     
     <text x="30" y="74">
-      <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ whoami</tspan>
+      <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ </tspan>
+      <tspan clip-path="url(#whoamiClip)" fill="#D8D8D8">whoami</tspan>
     </text>
-    <text x="30" y="96" fill="#6CB6FF">Prerana Arya</text>
+    <rect class="whoami-cursor" x="129" y="57" width="9" height="18" fill="#B8B8B8" />
+    <text class="whoami-output" x="30" y="96" fill="#6CB6FF" opacity="0">Prerana Arya</text>
 
     
     <text x="30" y="118">
-      <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ status --all</tspan>
+      <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ </tspan>
+      <tspan clip-path="url(#statusClip)" fill="#D8D8D8">status --all</tspan>
     </text>
-    <text x="30" y="96" font-style="italic" fill="#D0D0D0">Profile Status</text>
+    <rect class="status-cursor" x="129" y="101" width="9" height="18" fill="#B8B8B8" />
+    <text class="status-output" x="120" y="140" font-style="italic" fill="#D0D0D0" opacity="0">Profile Status</text>
 
     
+<!--  -->    
+
+
+    <g class="status-output" opacity="0">
     <rect x="30" y="152" width="600" height="236" fill="none" stroke="#C8C8C8" stroke-width="1.2" />
     <rect x="34" y="156" width="592" height="228" fill="none" stroke="#C8C8C8" stroke-width="1" />
     <line x1="172" y1="156" x2="172" y2="384" stroke="#C8C8C8" stroke-width="1" />
@@ -55,17 +116,22 @@
 
     <text x="48" y="358" fill="#6CB6FF">Hackathons</text>
     <text x="188" y="358" fill="#A6E22E">5+ Participated (SIH '24 Semi-Finalist)</text>
+    </g>
 
     
     <text x="30" y="418">
-      <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ uptime</tspan>
+      <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ </tspan>
+      <tspan clip-path="url(#uptimeClip)" fill="#D8D8D8">uptime</tspan>
     </text>
+    <rect class="uptime-cursor" x="129" y="401" width="9" height="18" fill="#B8B8B8" />
+    <text class="uptime-output" x="30" y="440" fill="#A6E22E" opacity="0">1608</text>
     
     <text x="30" y="464">
-      <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ exit</tspan>
+      <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ </tspan>
+      <tspan clip-path="url(#exitClip)" fill="#D8D8D8">exit</tspan>
     </text>
-    <text x="30" y="486" fill="#D8D8D8">exit</text>
-    <rect class="blink" x="30" y="496" width="9" height="18" fill="#B8B8B8" />
+    <rect class="exit-cursor" x="129" y="447" width="9" height="18" fill="#B8B8B8" />
+    <text class="exit-output" x="30" y="486" fill="#D8D8D8" opacity="0">exit</text>
 
   </g>
 </svg>
