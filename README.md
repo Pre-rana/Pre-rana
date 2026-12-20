@@ -6,8 +6,8 @@
 
 
 <!-- Animated Typing Header in Warm Amber -->
-<a href="https://github.com/Pre-rana">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=1000&color=D99B66&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Prerana+Arya.;AI+Systems+%C2%B7+Full-Stack+%C2%B7+Security" alt="Typing SVG" />
+<!-- <a href="https://github.com/Pre-rana">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=1000&color=D99B66&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Prerana+Arya.;AI+Systems+%C2%B7+Full-Stack+%C2%B7+Security" alt="Typing SVG" /> -->
 </a>
 
 <p>
