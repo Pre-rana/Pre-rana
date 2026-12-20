@@ -1,0 +1,9 @@
+$ cat status.yaml
+currently:
+role: "Incoming Intern @ Novartis (Hyderabad, Jan 2027)"
+research: "Quantum-Resilient Audio Auth (CRYSTALS-Dilithium / ML-DSA)"
+building: "FastAPI Backends & Agentic Workflows"
+previously:
+- "Cybersecurity Intern @ C-DAC Noida"
+- "Ex-President @ AssetMerkle, IGDTUW (Web3 & Blockchain Society)"
+- "Participated in 5+ Hackathons"
