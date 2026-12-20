@@ -39,10 +39,10 @@
 
     
     <text x="48" y="218" fill="#6CB6FF">Role</text>
-    <text x="188" y="218" fill="#A6E22E">Incoming Intern @ Novartis (Jan 2027)</text>
+    <text x="188" y="218" fill="#A6E22E">Incoming Intern @ Novartis</text>
 
     <text x="48" y="246" fill="#6CB6FF">Research</text>
-    <text x="188" y="246" fill="#A6E22E">Post-Quantum Audio Auth (ML-DSA)</text>
+    <text x="188" y="246" fill="#A6E22E">Post-Quantum Audio Authorization</text>
 
     <text x="48" y="274" fill="#6CB6FF">Building</text>
     <text x="188" y="274" fill="#A6E22E">FastAPI Backends &amp; Agentic Workflows</text>
