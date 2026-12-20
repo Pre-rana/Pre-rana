@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="120" viewBox="0 0 820 120">
+  <defs>
+    <clipPath id="line1">
+      <rect x="220" y="0" width="0" height="45">
+        <animate attributeName="width" from="0" to="380" dur="1.6s" begin="0.2s" fill="freeze" />
+      </rect>
+    </clipPath>
+    <clipPath id="line2">
+      <rect x="170" y="45" width="0" height="35">
+        <animate attributeName="width" from="0" to="480" dur="1.8s" begin="2.0s" fill="freeze" />
+      </rect>
+    </clipPath>
+    <clipPath id="line3">
+      <rect x="50" y="80" width="0" height="40">
+        <animate attributeName="width" from="0" to="720" dur="2.6s" begin="4.0s" fill="freeze" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="middle">
+    <text x="410" y="34" font-size="22" font-weight="700" fill="#D99B66" clip-path="url(#line1)">
+      Hie, I'm Prerana Arya
+    </text>
+    <text x="410" y="68" font-size="16.5" font-weight="600" fill="#E8B88A" clip-path="url(#line2)">
+      AI Engineer · Full-Stack Developer
+    </text>
+  </g>
+</svg>

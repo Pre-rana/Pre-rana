@@ -1,4 +1,9 @@
 <div align="center">
+  <a href="https://github.com/Pre-rana">
+    <img src="typing.svg" alt="Hi, I'm Prerana Arya" width="820" />
+  </a>
+</div>
+
 
 <!-- Animated Typing Header in Warm Amber -->
 <a href="https://github.com/Pre-rana">

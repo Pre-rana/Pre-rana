@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="660" height="540" viewBox="0 0 660 540">
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="490" viewBox="0 0 660 490">
   <style>
     .blink { animation: cursor-blink 1.1s steps(1) infinite; }
     @keyframes cursor-blink { 50% { opacity: 0; } }
   </style>
 
   
-  <rect width="660" height="540" rx="10" fill="#171719" />
+  <rect width="660" height="490" rx="10" fill="#171719" />
 
   
   <circle cx="36" cy="30" r="7.5" fill="#FF2E63" />
@@ -28,9 +28,6 @@
     <text x="120" y="140" font-style="italic" fill="#D0D0D0">Profile Status</text>
 
     
-<!--  -->    
-
-
     <rect x="30" y="152" width="600" height="236" fill="none" stroke="#C8C8C8" stroke-width="1.2" />
     <rect x="34" y="156" width="592" height="228" fill="none" stroke="#C8C8C8" stroke-width="1" />
     <line x1="172" y1="156" x2="172" y2="384" stroke="#C8C8C8" stroke-width="1" />
@@ -60,15 +57,11 @@
     <text x="188" y="358" fill="#A6E22E">5+ Participated (SIH '24 Semi-Finalist)</text>
 
     
-    <text x="30" y="418">
-      <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ uptime</tspan>
-    </text>
-    
-    <text x="30" y="464">
+    <text x="30" y="420">
       <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ exit</tspan>
     </text>
-    <text x="30" y="486" fill="#D8D8D8">exit</text>
-    <rect class="blink" x="30" y="496" width="9" height="18" fill="#B8B8B8" />
+    <text x="30" y="442" fill="#D8D8D8">exit</text>
+    <rect class="blink" x="30" y="452" width="9" height="18" fill="#B8B8B8" />
 
   </g>
 </svg>
