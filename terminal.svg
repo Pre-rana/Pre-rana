@@ -1,9 +1,71 @@
-<!-- $ cat status.yaml -->
-currently:
-role: "Incoming Intern @ Novartis (Hyderabad, Jan 2027)"
-research: "Quantum-Resilient Audio Auth (CRYSTALS-Dilithium / ML-DSA)"
-building: "FastAPI Backends and Agentic Workflows"
-previously:
-- "Cybersecurity Intern @ C-DAC Noida"
-- "Ex-President @ AssetMerkle, IGDTUW (Web3 and Blockchain Society)"
-- "Participated in 5+ Hackathons"
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="540" viewBox="0 0 660 540">
+  <style>
+    .blink { animation: cursor-blink 1.1s steps(1) infinite; }
+    @keyframes cursor-blink { 50% { opacity: 0; } }
+  </style>
+
+  
+  <rect width="660" height="540" rx="10" fill="#171719" />
+
+  
+  <circle cx="36" cy="30" r="7.5" fill="#FF2E63" />
+  <circle cx="60" cy="30" r="7.5" fill="#F5C26B" />
+  <circle cx="84" cy="30" r="7.5" fill="#A6E22E" />
+
+  
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">
+
+    
+    <text x="30" y="74">
+      <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ whoami</tspan>
+    </text>
+    <text x="30" y="96" fill="#6CB6FF">Prerana Arya</text>
+
+    
+    <text x="30" y="118">
+      <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ status --all</tspan>
+    </text>
+    <text x="30" y="96" font-style="italic" fill="#D0D0D0">Profile Status</text>
+
+    
+    <rect x="30" y="152" width="600" height="236" fill="none" stroke="#C8C8C8" stroke-width="1.2" />
+    <rect x="34" y="156" width="592" height="228" fill="none" stroke="#C8C8C8" stroke-width="1" />
+    <line x1="172" y1="156" x2="172" y2="384" stroke="#C8C8C8" stroke-width="1" />
+    <line x1="34" y1="190" x2="626" y2="190" stroke="#C8C8C8" stroke-width="1" />
+
+    
+    <text x="48" y="178" fill="#F4E06D" font-weight="700">Field</text>
+    <text x="188" y="178" fill="#F4E06D" font-weight="700">Details</text>
+
+    
+    <text x="48" y="218" fill="#6CB6FF">Role</text>
+    <text x="188" y="218" fill="#A6E22E">Incoming Intern @ Novartis (Jan 2027)</text>
+
+    <text x="48" y="246" fill="#6CB6FF">Research</text>
+    <text x="188" y="246" fill="#A6E22E">Post-Quantum Audio Auth (ML-DSA)</text>
+
+    <text x="48" y="274" fill="#6CB6FF">Building</text>
+    <text x="188" y="274" fill="#A6E22E">FastAPI Backends &amp; Agentic Workflows</text>
+
+    <text x="48" y="302" fill="#6CB6FF">Past Intern</text>
+    <text x="188" y="302" fill="#A6E22E">Cybersecurity @ C-DAC Noida</text>
+
+    <text x="48" y="330" fill="#6CB6FF">Leadership</text>
+    <text x="188" y="330" fill="#A6E22E">Ex-President @ AssetMerkle, IGDTUW</text>
+
+    <text x="48" y="358" fill="#6CB6FF">Hackathons</text>
+    <text x="188" y="358" fill="#A6E22E">5+ Participated (SIH '24 Semi-Finalist)</text>
+
+    
+    <text x="30" y="418">
+      <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ uptime</tspan>
+    </text>
+    
+    <text x="30" y="464">
+      <tspan fill="#FF47B3" font-weight="700">Pre-rana</tspan><tspan fill="#D8D8D8">:~$ exit</tspan>
+    </text>
+    <text x="30" y="486" fill="#D8D8D8">exit</text>
+    <rect class="blink" x="30" y="496" width="9" height="18" fill="#B8B8B8" />
+
+  </g>
+</svg>
